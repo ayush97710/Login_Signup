@@ -1,113 +1,93 @@
-# 🔐 Login & Sign Up Authentication UI
+<!DOCTYPE html>
+<html lang="en">
 
-A modern, responsive Login and Sign Up web interface built using HTML, CSS, and JavaScript.
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login &amp; Sign Up — Homework Starter</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
 
-This project provides a clean authentication UI with a dark theme, interactive form switching, password visibility
-controls, and basic client-side form validation.
+<body>
+    <main class="auth-wrapper">
+        <section class="auth-card">
+            <div class="brand">
+                <div class="logo-dot"></div>
+                <span>Ayush Kumar</span>
+            </div>
 
-## 👨‍💻 Developer
+            <h1 id="form-title">Welcome Back</h1>
+            <p id="form-subtitle" class="subtitle">Login to continue your internship journey.</p>
 
-**Ayush Kumar**
+            <div class="mode-switch" role="tablist" aria-label="Authentication Mode">
+                <button type="button" id="btn-mode-login" class="mode-btn active" role="tab"
+                    aria-selected="true">Login</button>
+                <button type="button" id="btn-mode-signup" class="mode-btn" role="tab" aria-selected="false">Sign
+                    Up</button>
+            </div>
 
-## ✨ Features
+            <!-- Login Form -->
+            <form id="login-form" class="auth-form active" novalidate>
+                <div class="field">
+                    <label for="login-email">Email Address</label>
+                    <input type="email" id="login-email" placeholder="you@example.com" required />
+                </div>
+                <div class="field">
+                    <label for="login-password">Password</label>
+                    <div class="password-wrap">
+                        <input type="password" id="login-password" placeholder="Enter password" required />
+                        <button type="button" class="toggle-pass" data-target="login-password"
+                            aria-label="Toggle password">Show</button>
+                    </div>
+                </div>
+                <div class="row-between">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="remember-me" />
+                        <span>Remember me</span>
+                    </label>
+                    <a href="#" id="forgot-link" class="link-muted">Forgot password?</a>
+                </div>
+                <button type="submit" class="submit-btn">Login</button>
+            </form>
 
-- Modern and responsive dark UI design.
-- Login and Sign Up form switching.
-- Show/Hide password functionality.
-- Email format validation.
-- Password length validation (minimum 6 characters).
-- Confirm password matching.
-- Remember Me checkbox.
-- Forgot Password interface.
-- Success and error messages.
-- Mobile-friendly layout.
-- Smooth hover and focus effects.
+            <!-- Sign Up Form -->
+            <form id="signup-form" class="auth-form" novalidate>
+                <div class="field">
+                    <label for="signup-name">Full Name</label>
+                    <input type="text" id="signup-name" placeholder="Your full name" required />
+                </div>
+                <div class="field">
+                    <label for="signup-email">Email Address</label>
+                    <input type="email" id="signup-email" placeholder="you@example.com" required />
+                </div>
+                <div class="field">
+                    <label for="signup-password">Password</label>
+                    <div class="password-wrap">
+                        <input type="password" id="signup-password" placeholder="Min 6 characters" required />
+                        <button type="button" class="toggle-pass" data-target="signup-password"
+                            aria-label="Toggle password">Show</button>
+                    </div>
+                </div>
+                <div class="field">
+                    <label for="signup-confirm">Confirm Password</label>
+                    <div class="password-wrap">
+                        <input type="password" id="signup-confirm" placeholder="Re-enter password" required />
+                        <button type="button" class="toggle-pass" data-target="signup-confirm"
+                            aria-label="Toggle password">Show</button>
+                    </div>
+                </div>
+                <button type="submit" class="submit-btn">Create Account</button>
+            </form>
 
-## 🛠️ Technologies Used
+            <div id="status-msg" class="status-msg" role="status" aria-live="polite"></div>
 
-| Technology | Purpose |
-|---|---|
-| HTML5 | Structure of the webpage |
-| CSS3 | Styling and responsive design |
-| JavaScript | Interactions and form validation |
+            <p class="footer-note">
+                Starter template — customize colors, layout &amp; features, then deploy live!
+            </p>
+        </section>
+    </main>
 
-## 📁 Project Structure
+    <script src="script.js"></script>
+</body>
 
-```text
-autosoft-login-signup-homework/
-│
-├── index.html # Main HTML structure
-├── style.css # Styling and responsive design
-├── script.js # JavaScript functionality
-├── README.md # Project documentation
-└── .gitignore # Git ignored files
-```
-
-## 🚀 Getting Started
-
-Follow these steps to run the project locally.
-
-### 1. Clone the Repository
-
-```bash
-git clone YOUR_REPOSITORY_URL
-```
-
-### 2. Open Project Folder
-
-```bash
-cd autosoft-login-signup-homework
-```
-
-### 3. Run the Project
-
-Open `index.html` in your browser.
-
-You can also use the **Live Server** extension in Visual Studio Code.
-
-## 📸 Project Preview
-
-The application includes two main interfaces:
-
-**Login Page**
-- Email address
-- Password
-- Remember Me
-- Forgot Password
-- Login button
-
-**Sign Up Page**
-- Full Name
-- Email Address
-- Password
-- Confirm Password
-- Create Account button
-
-## 🔍 Form Validation
-
-The JavaScript functionality checks:
-
-- Empty input fields.
-- Valid email format.
-- Minimum password length.
-- Password and confirm password matching.
-
-**Note:** This project currently provides frontend functionality and client-side validation only. Actual user
-registration, authentication, password recovery, and database integration require a backend API.
-
-## 🎯 Project Objective
-
-The objective of this project is to practice frontend web development concepts, including HTML structure, CSS styling,
-responsive layouts, JavaScript DOM manipulation, event handling, and form validation.
-
-## 👨‍💻 Author
-
-**Ayush Kumar**
-
-- GitHub: [@ayush97710](https://github.com/ayush97710)
-
----
-
-⭐ If you like this project, feel free to explore and improve it.
-
-**Built with ❤️ using HTML, CSS & JavaScript.**
+</html>
